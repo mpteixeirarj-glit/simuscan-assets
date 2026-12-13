@@ -1,45 +1,64 @@
 # Vídeos de exame do SimuScan
 
-Vídeos tocados na tela **Retro Recon** do console Gama do SimuScan. Eles são servidos pelo
-GitHub Pages deste repositório, no endereço:
+Vídeos de cortes axiais tocados pelo console Gama do SimuScan (Retro Recon e, em breve, a página de
+aquisição de imagens). Eles são servidos pelo GitHub Pages deste repositório:
 
 ```
 https://mpteixeirarj-glit.github.io/simuscan-assets/videos/<arquivo>.mp4
 ```
 
 Enquanto o arquivo de um exame não existir aqui, o SimuScan mostra o aviso **"Vídeo em produção"**.
+No app, o catálogo fica em `src/data/gama/videos.js` (repositório `simuscan-app`).
 
-## Nomes dos arquivos
+## Vídeos atuais (nomes padrão)
 
-Use **exatamente** estes nomes (minúsculas, sem acento, extensão `.mp4`):
+Os nomes abaixo são o **padrão**: não renomeie, porque o app procura exatamente estes arquivos.
 
-| Arquivo            | Exame no SimuScan       |
-|--------------------|-------------------------|
-| `cranio.mp4`       | Crânio S/C              |
-| `face.mp4`         | Face                    |
-| `pescoco.mp4`      | Pescoço S/C             |
-| `torax.mp4`        | Tórax                   |
-| `abdomen_sc.mp4`   | Abdômen e Pelve S/C     |
-| `abdomen_cc.mp4`   | Abdômen e Pelve C/C     |
-| `col_cervical.mp4` | Coluna cervical         |
-| `col_dorsal.mp4`   | Coluna dorsal           |
-| `col_lombar.mp4`   | Coluna lombar           |
-| `bacia.mp4`        | Bacia                   |
-| `joelho.mp4`       | Joelho                  |
-| `tornozelo.mp4`    | Tornozelo               |
-| `pe.mp4`           | Pé                      |
+| Arquivo | Conteúdo | Sentido dos cortes |
+|---|---|---|
+| `cranio-sem-contraste.mp4` | Crânio sem contraste, janela de cérebro | sobe (pescoço → vértice) |
+| `angio-cranio-arterial.mp4` | Angio de crânio, fase arterial | sobe |
+| `angio-cranio-venosa.mp4` | Angio de crânio, fase venosa | sobe |
+| `spn.mp4` | Seios da face e crânio, janela óssea | sobe |
+| `coronaria.mp4` | Angio de coronárias | desce |
+| `mediastino-tx.mp4` | Tórax, janela de mediastino | desce |
+| `pulmao-tx.mp4` | Tórax, janela de pulmão | desce |
+| `mediastino-tx.abd.plv.mp4` | Tórax, abdome e pelve, partes moles | desce |
+| `pulmao-tx.abd.plv.mp4` | Tórax, abdome e pelve, janela de pulmão | desce |
+| `abdplv-sem-contraste.mp4` | Abdome e pelve sem contraste | desce |
+| `abdplv-nefrografica.portal.mp4` | Abdome e pelve, fase portal (nefrográfica) | desce |
+| `abdplv-tardia.mp4` | Abdome e pelve, fase tardia (excretora) | desce |
+| `entero.mp4` | Enterografia | desce |
+
+## Próximos vídeos (nomes sugeridos)
+
+Prioridade 1: `coluna-cervical.mp4`, `coluna-dorsal.mp4`, `coluna-lombar.mp4`, `pescoco-contraste.mp4`,
+`angio-tep.mp4`, `angio-aorta-total.mp4`, `bacia-quadril.mp4`, `joelho.mp4`, `tornozelo-pe.mp4`,
+`ombro.mp4`, `punho-mao.mp4`.
+
+Prioridade 2: `mmii.mp4`, `cotovelo.mp4`, `score-calcio.mp4`, `colonografia.mp4`, `ouvido-mastoide.mp4`,
+`hipofise.mp4`.
+
+Prioridade 3: `perfusao-cranio.mp4`, `biopsia.mp4`.
+
+Opcionais: `coxa.mp4`, `perna.mp4`, `braco.mp4`, `antebraco.mp4`, `orbitas.mp4`.
+
+Os protocolos que cada vídeo cobre estão no `ORIENTACOES-SIMUSCAN.md` do `simuscan-app` (seção 6).
+Um vídeo novo só passa a tocar depois de entrar no catálogo do app.
 
 ## Regras para cada vídeo
 
-- **Formato:** MP4 com vídeo **H.264** (o que todos os navegadores tocam).
+- **Formato:** MP4 com vídeo **H.264** (o que todos os navegadores tocam), de preferência **512×512**, sem áudio.
 - **Tamanho máximo:** **25 MB** por arquivo.
-- **Sem identificação:** nada de nome, ID ou data de nascimento do paciente, nome ou logotipo
-  da instituição, nem nome, logotipo ou tela de **fabricante** de equipamento. Corte ou cubra
-  essas informações antes de enviar.
+- **Sentido:** de preferência com os cortes **descendo** (cabeça → pés).
+- **Nome:** minúsculas, sem acento e sem espaço; palavras separadas por hífen.
+- **Sem identificação:** nada de nome, ID ou data de nascimento do paciente, nome ou logotipo da
+  instituição, nem nome, logotipo ou tela de **fabricante** de equipamento. Corte ou cubra essas
+  informações antes de enviar.
 - Material de uso **educacional**.
 
 ## Como enviar
 
 1. Abra a pasta `videos/` no GitHub e use **Add file → Upload files**.
-2. Confira se o nome do arquivo é igual ao da tabela.
+2. Confira se o nome do arquivo segue as regras acima.
 3. Faça o commit na branch `main`. Em alguns minutos o GitHub Pages publica o arquivo.
