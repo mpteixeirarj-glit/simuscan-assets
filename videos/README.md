@@ -1,7 +1,7 @@
 # Vídeos de exame do SimuScan
 
-Vídeos de cortes axiais tocados pelo console Gama do SimuScan (Retro Recon e, em breve, a página de
-aquisição de imagens). Eles são servidos pelo GitHub Pages deste repositório:
+Vídeos de cortes axiais tocados pelo console Gama do SimuScan (Retro Recon e a página de aquisição de
+imagens do exame). Eles são servidos pelo GitHub Pages deste repositório:
 
 ```
 https://mpteixeirarj-glit.github.io/simuscan-assets/videos/<arquivo>.mp4
@@ -29,6 +29,25 @@ Os nomes abaixo são o **padrão**: não renomeie, porque o app procura exatamen
 | `abdplv-nefrografica.portal.mp4` | Abdome e pelve, fase portal (nefrográfica) | desce |
 | `abdplv-tardia.mp4` | Abdome e pelve, fase tardia (excretora) | desce |
 | `entero.mp4` | Enterografia | desce |
+
+## Dados brutos (vídeo da aquisição)
+
+Na aquisição do exame, o raio X toca primeiro um vídeo curto de **dados brutos** (poucos cortes); o tempo de
+exposição é a duração dele. Depois de 3 s rodam as reconstruções (os vídeos da tabela acima), uma por vez,
+com 1,5 s entre elas. Um arquivo por tipo de exame:
+
+| Arquivo | Protocolos |
+|---|---|
+| `rawdata.cranio.mp4` | 1.1 Crânio rotina |
+| `rawdata.angio-cranio.mp4` | 1.8 Crânio angio |
+| `rawdata.spn.mp4` | 1.2 Seios da face, 1.7 Face |
+| `rawdata.torax.mp4` | 2.2 Tórax rotina |
+| `rawdata.coronaria.mp4` | 2.10 Angio de coronárias |
+| `rawdata.tx-abd-plv.mp4` | 3.5 Tórax, abdome e pelve |
+| `rawdata.abdplv.mp4` | 3.1 Abdome e pelve, 3.6 Abdome, 3.9 Urografia |
+| `rawdata.entero.mp4` | 3.10 Enterografia |
+
+Sem o arquivo, a tela mostra "Vídeo em produção" no raio X e usa um tempo estimado pelo comprimento do exame.
 
 ## Próximos vídeos (nomes sugeridos)
 
